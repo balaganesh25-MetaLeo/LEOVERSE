@@ -1,0 +1,16 @@
+{
+  "channels": [
+    {
+      "partner": "Sample Partner",
+      "items": [
+        {
+          "title": "Sample WebXR Experience",
+          "url": "https://example.com/webxr", 
+          "thumb": "https://example.com/thumbs/webxr.png",
+          "tags": ["webxr","demo"],
+          "description": "A quick demo experience (opens in Quest Browser)."
+        }
+      ]
+    }
+  ]
+}
